@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perdebatan dengan AI</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="badge">Latihan Retorika + Hiburan</p>
+        <h1>Perdebatan dengan AI</h1>
+        <p>
+          Pilih topik, tentukan posisi AI, lalu adu argumen. Tenang, lawanmu ini memang dirancang
+          <strong>ngotot terus</strong>.
+        </p>
+      </header>
+
+      <section class="setup-card">
+        <div class="field-grid">
+          <label>
+            Topik debat
+            <input id="topicInput" type="text" placeholder="Contoh: Pecel vs Salad" />
+          </label>
+
+          <label>
+            Posisi AI
+            <select id="stanceInput">
+              <option value="Mendukung sisi PRO topik">AI jadi kubu PRO</option>
+              <option value="Mendukung sisi KONTRA topik">AI jadi kubu KONTRA</option>
+            </select>
+          </label>
+
+          <label>
+            Gaya debat AI (opsional)
+            <input id="styleInput" type="text" placeholder="Contoh: sarkas halus ala standup" />
+          </label>
+        </div>
+      </section>
+
+      <section class="chat-card">
+        <div id="chatBox" class="chat-box" aria-live="polite"></div>
+
+        <form id="chatForm" class="composer">
+          <textarea
+            id="messageInput"
+            rows="3"
+            placeholder="Tulis argumen pertamamu di sini..."
+            required
+          ></textarea>
+          <button id="sendBtn" type="submit">Gas Debat</button>
+        </form>
+      </section>
+    </main>
+
+    <template id="bubbleTemplate">
+      <article class="bubble-wrap">
+        <span class="role-tag"></span>
+        <p class="bubble-text"></p>
+      </article>
+    </template>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
